@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+  <script>
+window.addEventListener('DOMContentLoaded', () => {
+  const img = document.createElement('img');
+  img.src = './my-photo.png.png';
+  img.style.cssText = 'position:fixed;bottom:20px;left:50%;transform:translateX(-50%);width:180px;height:auto;z-index:99999;';
+  document.body.appendChild(img);
+});
+</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>MochiTree — Spatial Soft-Body Installation</title>
